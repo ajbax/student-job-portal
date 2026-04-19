@@ -46,15 +46,15 @@ export default function RegisterPage() {
   }
 
   return (
-    <div className="min-h-[calc(100vh-93px)] flex items-start justify-center px-4 py-8 bg-[#f2f3f3]">
+    <div className="min-h-[calc(100vh-93px)] flex items-start justify-center px-4 py-8 bg-[#F1F1F1]">
       <div className="w-full max-w-lg">
         <div className="bg-white border border-[#d5d9d9] rounded-lg shadow-sm overflow-hidden">
           {/* Header */}
-          <div className="bg-[#232F3E] px-6 py-4">
+          <div className="bg-[#2CA5FF] px-6 py-4">
             <h1 className="text-lg font-bold text-white">Create your Student account</h1>
-            <p className="text-gray-400 text-xs mt-0.5">
+            <p className="text-white/80 text-xs mt-0.5">
               Already have an account?{' '}
-              <Link to="/login" className="text-[#FF9900] hover:underline">Sign in</Link>
+              <Link to="/login" className="text-[#F1F1F1] font-semibold hover:underline">Sign in</Link>
             </p>
           </div>
 

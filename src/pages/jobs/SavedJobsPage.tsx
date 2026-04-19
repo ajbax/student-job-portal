@@ -7,7 +7,7 @@ export default function SavedJobsPage() {
 
   return (
     <div>
-      <div className="bg-[#232F3E] px-4 py-5">
+      <div className="bg-[#2CA5FF] px-4 py-5">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-lg font-bold text-white">Saved Jobs</h1>
           <p className="text-gray-400 text-xs mt-0.5">Jobs you bookmarked for later</p>
@@ -35,7 +35,7 @@ export default function SavedJobsPage() {
             <p className="text-[#0f1111] font-semibold mb-1">No saved jobs yet</p>
             <p className="text-sm text-[#565959] mb-4">Click the bookmark icon on any job to save it for later</p>
             <Link to="/jobs">
-              <button className="bg-[#FF9900] hover:bg-[#e88a00] text-[#0f1111] font-semibold text-sm px-4 py-2 rounded transition-colors">
+              <button className="bg-[#2CA5FF] hover:bg-[#1a8fd4] text-white font-semibold text-sm px-4 py-2 rounded transition-colors">
                 Browse jobs
               </button>
             </Link>

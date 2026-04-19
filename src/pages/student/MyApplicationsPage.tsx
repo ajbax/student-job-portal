@@ -8,7 +8,7 @@ export default function MyApplicationsPage() {
 
   return (
     <div>
-      <div className="bg-[#232F3E] px-4 py-5">
+      <div className="bg-[#2CA5FF] px-4 py-5">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-lg font-bold text-white">My Applications</h1>
           <p className="text-gray-400 text-xs mt-0.5">Track all your job applications in one place</p>
@@ -33,7 +33,7 @@ export default function MyApplicationsPage() {
             <p className="text-sm text-[#565959]">{applications.length} application{applications.length !== 1 ? 's' : ''}</p>
           )}
           <Link to="/jobs">
-            <button className="text-xs bg-[#FF9900] hover:bg-[#e88a00] text-[#0f1111] font-semibold px-3 py-1.5 rounded transition-colors">
+            <button className="text-xs bg-[#2CA5FF] hover:bg-[#1a8fd4] text-white font-semibold px-3 py-1.5 rounded transition-colors">
               + Apply to more jobs
             </button>
           </Link>
@@ -61,7 +61,7 @@ export default function MyApplicationsPage() {
             <p className="text-[#0f1111] font-semibold mb-1">No applications yet</p>
             <p className="text-sm text-[#565959] mb-4">Start applying to find your next opportunity</p>
             <Link to="/jobs">
-              <button className="bg-[#FF9900] hover:bg-[#e88a00] text-[#0f1111] font-semibold text-sm px-4 py-2 rounded transition-colors">
+              <button className="bg-[#2CA5FF] hover:bg-[#1a8fd4] text-white font-semibold text-sm px-4 py-2 rounded transition-colors">
                 Browse open positions
               </button>
             </Link>
@@ -69,11 +69,11 @@ export default function MyApplicationsPage() {
         ) : (
           <div className="space-y-3">
             {applications.map((app) => (
-              <div key={app.id} className="bg-white border border-[#d5d9d9] rounded p-4 hover:border-[#e77600] transition-colors">
+              <div key={app.id} className="bg-white border border-[#d5d9d9] rounded p-4 hover:border-[#2CA5FF] transition-colors">
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex-1 min-w-0">
                     <h2 className="font-semibold text-[#0f1111]">
-                      <Link to={`/jobs/${app.jobId}`} className="text-[#0066c0] hover:text-[#c45500] hover:underline">
+                      <Link to={`/jobs/${app.jobId}`} className="text-[#0066c0] hover:text-[#1a8fd4] hover:underline">
                         {app.job?.title ?? 'Position'}
                       </Link>
                     </h2>

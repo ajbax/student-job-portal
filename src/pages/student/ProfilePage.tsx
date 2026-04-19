@@ -53,7 +53,7 @@ export default function ProfilePage() {
 
   return (
     <div>
-      <div className="bg-[#232F3E] px-4 py-5">
+      <div className="bg-[#2CA5FF] px-4 py-5">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-lg font-bold text-white">Account settings</h1>
           <p className="text-gray-400 text-xs mt-0.5">Manage your profile information</p>
@@ -121,7 +121,7 @@ export default function ProfilePage() {
           <aside className="w-56 shrink-0 hidden md:block space-y-3">
             <div className="bg-white border border-[#d5d9d9] rounded p-4">
               <div className="flex items-center gap-3 mb-3 pb-3 border-b border-[#e7e7e7]">
-                <div className="w-10 h-10 rounded-full bg-[#FF9900] flex items-center justify-center text-[#232F3E] font-bold">
+                <div className="w-10 h-10 rounded-full bg-[#2CA5FF] flex items-center justify-center text-white font-bold">
                   {user?.firstName?.[0]}
                 </div>
                 <div>

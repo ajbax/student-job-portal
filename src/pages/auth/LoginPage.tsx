@@ -40,12 +40,12 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="min-h-[calc(100vh-93px)] flex items-center justify-center px-4 py-10 bg-[#f2f3f3]">
+    <div className="min-h-[calc(100vh-93px)] flex items-center justify-center px-4 py-10 bg-[#F1F1F1]">
       <div className="w-full max-w-sm">
         <div className="bg-white border border-[#d5d9d9] rounded-lg p-6 shadow-sm">
           <h1 className="text-xl font-bold text-[#0f1111] mb-1">Sign in</h1>
           <p className="text-sm text-[#565959] mb-5">New to the portal?{' '}
-            <Link to="/register" className="text-[#0066c0] hover:text-[#c45500] hover:underline font-medium">
+            <Link to="/register" className="text-[#0066c0] hover:text-[#1a8fd4] hover:underline font-medium">
               Create your Student account
             </Link>
           </p>

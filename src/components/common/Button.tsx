@@ -8,7 +8,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantClasses = {
   primary:
-    'bg-[#FF9900] hover:bg-[#e88a00] active:bg-[#d4800a] text-[#0f1111] border border-[#e88a00] shadow-sm disabled:bg-[#FFD580] disabled:border-[#FFD580] disabled:cursor-not-allowed',
+    'bg-[#2CA5FF] hover:bg-[#1a8fd4] active:bg-[#1578b8] text-white border border-[#2CA5FF] shadow-sm disabled:bg-[#bfdbfe] disabled:border-[#bfdbfe] disabled:cursor-not-allowed',
   secondary:
     'bg-white hover:bg-gray-50 active:bg-gray-100 text-[#0f1111] border border-[#d5d9d9] shadow-sm disabled:opacity-50 disabled:cursor-not-allowed',
   danger:
@@ -35,7 +35,7 @@ export default function Button({
   return (
     <button
       disabled={disabled || isLoading}
-      className={`inline-flex items-center justify-center font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-[#FF9900] focus:ring-offset-1 ${variantClasses[variant]} ${sizeClasses[size]} ${className}`}
+      className={`inline-flex items-center justify-center font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-[#2CA5FF] focus:ring-offset-1 ${variantClasses[variant]} ${sizeClasses[size]} ${className}`}
       {...props}
     >
       {isLoading ? (

@@ -126,14 +126,14 @@ export default function JobDetailPage() {
               <ul className="space-y-2 mb-6">
                 {job.requirements.map((req, i) => (
                   <li key={i} className="flex items-start gap-2 text-sm text-[#0f1111]">
-                    <span className="text-[#FF9900] font-bold mt-0.5 shrink-0">›</span>
+                    <span className="text-[#2CA5FF] font-bold mt-0.5 shrink-0">›</span>
                     {req}
                   </li>
                 ))}
               </ul>
 
               {job.isActive && !isAuthenticated && (
-                <div className="bg-[#fffbf0] border border-[#e6a817] rounded p-4 text-sm">
+                <div className="bg-[#eff8ff] border border-[#93c5fd] rounded p-4 text-sm">
                   <p className="font-semibold text-[#0f1111] mb-1">Ready to apply?</p>
                   <p className="text-[#565959] mb-3">Sign in or create an account to submit your application.</p>
                   <div className="flex gap-2">
@@ -171,7 +171,7 @@ export default function JobDetailPage() {
           </div>
 
           {daysLeft > 0 && (
-            <div className={`rounded p-3 text-xs text-center border ${daysLeft <= 7 ? 'bg-red-50 border-red-300 text-red-700' : 'bg-[#fffbf0] border-[#e6a817] text-[#a46200]'}`}>
+            <div className={`rounded p-3 text-xs text-center border ${daysLeft <= 7 ? 'bg-red-50 border-red-300 text-red-700' : 'bg-[#eff8ff] border-[#93c5fd] text-[#1578b8]'}`}>
               <p className="font-bold text-base">{daysLeft}</p>
               <p>day{daysLeft !== 1 ? 's' : ''} remaining to apply</p>
             </div>

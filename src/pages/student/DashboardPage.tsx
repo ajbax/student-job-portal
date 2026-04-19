@@ -25,10 +25,10 @@ export default function DashboardPage() {
 
   return (
     <div>
-      <div className="bg-[#232F3E] px-4 py-6">
+      <div className="bg-[#2CA5FF] px-4 py-6">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-4 flex-wrap">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-full bg-[#FF9900] flex items-center justify-center text-[#232F3E] text-lg font-bold">
+            <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center text-[#2CA5FF] text-lg font-bold">
               {user?.firstName?.[0]}
             </div>
             <div>
@@ -37,7 +37,7 @@ export default function DashboardPage() {
             </div>
           </div>
           <Link to="/jobs">
-            <button className="flex items-center gap-2 bg-[#FF9900] hover:bg-[#e88a00] text-[#0f1111] font-semibold text-sm px-4 py-2 rounded transition-colors">
+            <button className="flex items-center gap-2 bg-[#F1F1F1] hover:bg-white text-[#0f1111] font-semibold text-sm px-4 py-2 rounded transition-colors">
               <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
               </svg>
@@ -136,16 +136,16 @@ export default function DashboardPage() {
                 ) : (
                   <div className="space-y-2">
                     {recommendations.map((job) => (
-                      <div key={job.id} className="flex items-center justify-between gap-3 p-2.5 border border-[#e7e7e7] rounded hover:border-[#e77600] transition-colors">
+                      <div key={job.id} className="flex items-center justify-between gap-3 p-2.5 border border-[#e7e7e7] rounded hover:border-[#2CA5FF] transition-colors">
                         <div className="flex-1 min-w-0">
                           <Link to={`/jobs/${job.id}`} className="text-[#0066c0] hover:underline text-sm font-medium block truncate">{job.title}</Link>
                           <p className="text-xs text-[#565959]">{job.company} · {job.location}</p>
                         </div>
                         <div className="flex items-center gap-2 shrink-0">
-                          <span className="text-xs font-semibold text-[#a46200] bg-[#fffbf0] border border-[#e6a817] px-2 py-0.5 rounded">
+                          <span className="text-xs font-semibold text-[#1578b8] bg-[#eff8ff] border border-[#93c5fd] px-2 py-0.5 rounded">
                             {job.matchScore}% match
                           </span>
-                          <Link to={`/jobs/${job.id}/apply`} className="text-xs bg-[#FF9900] hover:bg-[#e88a00] text-[#0f1111] font-semibold px-2.5 py-1 rounded transition-colors">
+                          <Link to={`/jobs/${job.id}/apply`} className="text-xs bg-[#2CA5FF] hover:bg-[#1a8fd4] text-white font-semibold px-2.5 py-1 rounded transition-colors">
                             Apply
                           </Link>
                         </div>
@@ -159,11 +159,11 @@ export default function DashboardPage() {
 
           {/* Sidebar */}
           <aside className="w-64 shrink-0 hidden lg:block space-y-3">
-            <div className="bg-[#fffbf0] border border-[#e6a817] rounded p-4">
+            <div className="bg-[#eff8ff] border border-[#93c5fd] rounded p-4">
               <p className="text-sm font-bold text-[#0f1111] mb-1">Complete your profile</p>
               <p className="text-xs text-[#565959] mb-3">A complete profile improves your job matches.</p>
               <Link to="/profile">
-                <button className="w-full text-xs bg-[#FF9900] hover:bg-[#e88a00] text-[#0f1111] font-semibold py-1.5 rounded transition-colors">
+                <button className="w-full text-xs bg-[#2CA5FF] hover:bg-[#1a8fd4] text-white font-semibold py-1.5 rounded transition-colors">
                   Update profile
                 </button>
               </Link>
@@ -196,7 +196,7 @@ export default function DashboardPage() {
                   { to: '/jobs', label: 'Browse jobs' },
                 ].map((link) => (
                   <li key={link.to}>
-                    <Link to={link.to} className="text-[#0066c0] hover:text-[#c45500] hover:underline">{link.label}</Link>
+                    <Link to={link.to} className="text-[#0066c0] hover:text-[#1a8fd4] hover:underline">{link.label}</Link>
                   </li>
                 ))}
               </ul>

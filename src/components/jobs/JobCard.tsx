@@ -21,13 +21,13 @@ export default function JobCard({ job, matchScore }: JobCardProps) {
   const daysLeft = Math.ceil((new Date(job.deadline).getTime() - Date.now()) / 86400000)
 
   return (
-    <div className="bg-white border border-[#d5d9d9] rounded hover:border-[#e77600] hover:shadow-md transition-all group">
+    <div className="bg-white border border-[#d5d9d9] rounded hover:border-[#2CA5FF] hover:shadow-md transition-all group">
       <div className="p-4">
         <div className="flex items-start justify-between gap-2 mb-2">
           <div className="flex-1 min-w-0">
             <Link
               to={`/jobs/${job.id}`}
-              className="text-[#0066c0] hover:text-[#c45500] hover:underline font-medium text-sm line-clamp-1"
+              className="text-[#0066c0] hover:text-[#1a8fd4] hover:underline font-medium text-sm line-clamp-1"
             >
               {job.title}
             </Link>
@@ -35,7 +35,7 @@ export default function JobCard({ job, matchScore }: JobCardProps) {
           </div>
           <div className="flex items-center gap-1.5 shrink-0">
             {matchScore !== undefined && (
-              <span className="text-[10px] px-1.5 py-0.5 bg-[#fffbf0] border border-[#e6a817] text-[#a46200] rounded font-semibold">
+              <span className="text-[10px] px-1.5 py-0.5 bg-[#eff8ff] border border-[#93c5fd] text-[#1578b8] rounded font-semibold">
                 {matchScore}% match
               </span>
             )}
@@ -45,7 +45,7 @@ export default function JobCard({ job, matchScore }: JobCardProps) {
             <button
               onClick={(e) => { e.preventDefault(); toggleSave(job) }}
               title={saved ? 'Remove from saved' : 'Save job'}
-              className={`p-1 rounded transition-colors ${saved ? 'text-[#FF9900]' : 'text-[#888c8c] hover:text-[#FF9900]'}`}
+              className={`p-1 rounded transition-colors ${saved ? 'text-[#2CA5FF]' : 'text-[#888c8c] hover:text-[#2CA5FF]'}`}
             >
               <svg className="w-4 h-4" fill={saved ? 'currentColor' : 'none'} viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z" />
@@ -79,7 +79,7 @@ export default function JobCard({ job, matchScore }: JobCardProps) {
         </div>
         <Link
           to={`/jobs/${job.id}`}
-          className="text-xs text-[#0066c0] hover:text-[#c45500] hover:underline whitespace-nowrap ml-2"
+          className="text-xs text-[#0066c0] hover:text-[#1a8fd4] hover:underline whitespace-nowrap ml-2"
         >
           View →
         </Link>

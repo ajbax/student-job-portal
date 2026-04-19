@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Claude Code
+CLAUDE.md
+.claude/
+
 # Environment variables
 .env
 .env.*

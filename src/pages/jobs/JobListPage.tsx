@@ -15,22 +15,22 @@ export default function JobListPage() {
   return (
     <div>
       {/* Hero */}
-      <div className="bg-[#232F3E] py-10 px-4">
+      <div className="bg-[#2CA5FF] py-10 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
             <div>
-              <p className="text-[#FF9900] text-xs font-semibold uppercase tracking-widest mb-1">Student Job Portal</p>
+              <p className="text-[#F1F1F1] text-xs font-semibold uppercase tracking-widest mb-1">Student Job Portal</p>
               <h1 className="text-2xl sm:text-3xl font-bold text-white">Find Your Next Opportunity</h1>
-              <p className="text-gray-400 text-sm mt-1">Internships, co-ops, and full-time roles for students</p>
+              <p className="text-white/70 text-sm mt-1">Internships, co-ops, and full-time roles for students</p>
             </div>
             <div className="flex gap-3 text-center shrink-0">
               {[
                 { value: isLoading ? '…' : String(total), label: 'Open positions' },
                 { value: String(savedList.length) || '0', label: 'Saved jobs' },
               ].map((stat) => (
-                <div key={stat.label} className="bg-white/10 border border-white/20 rounded px-4 py-2 min-w-[80px]">
-                  <p className="text-[#FF9900] font-bold text-lg">{stat.value}</p>
-                  <p className="text-gray-300 text-xs">{stat.label}</p>
+                <div key={stat.label} className="bg-white/20 border border-white/30 rounded px-4 py-2 min-w-[80px]">
+                  <p className="text-white font-bold text-lg">{stat.value}</p>
+                  <p className="text-white/80 text-xs">{stat.label}</p>
                 </div>
               ))}
             </div>
@@ -49,7 +49,7 @@ export default function JobListPage() {
                   <p className="font-semibold text-[#0f1111] mb-2">Job Type</p>
                   {['full-time', 'part-time', 'internship', 'co-op'].map((t) => (
                     <label key={t} className="flex items-center gap-2 py-0.5 cursor-pointer hover:text-[#0066c0]">
-                      <input type="checkbox" className="accent-[#FF9900]" />
+                      <input type="checkbox" className="accent-[#2CA5FF]" />
                       {t.charAt(0).toUpperCase() + t.slice(1)}
                     </label>
                   ))}
@@ -58,7 +58,7 @@ export default function JobListPage() {
                   <p className="font-semibold text-[#0f1111] mb-2">Posted within</p>
                   {['Last 24 hours', 'Last 7 days', 'Last 30 days'].map((t) => (
                     <label key={t} className="flex items-center gap-2 py-0.5 cursor-pointer hover:text-[#0066c0]">
-                      <input type="radio" name="posted" className="accent-[#FF9900]" />
+                      <input type="radio" name="posted" className="accent-[#2CA5FF]" />
                       {t}
                     </label>
                   ))}
@@ -66,7 +66,7 @@ export default function JobListPage() {
                 {savedList.length > 0 && (
                   <div className="pt-2 border-t border-[#e7e7e7]">
                     <Link to="/saved" className="flex items-center gap-1.5 text-[#0066c0] hover:underline font-medium">
-                      <svg className="w-3.5 h-3.5 text-[#FF9900]" fill="currentColor" viewBox="0 0 24 24">
+                      <svg className="w-3.5 h-3.5 text-[#2CA5FF]" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M17.593 3.322c1.1.128 1.907 1.077 1.907 2.185V21L12 17.25 4.5 21V5.507c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0111.186 0z" />
                       </svg>
                       Saved jobs ({savedList.length})

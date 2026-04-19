@@ -45,7 +45,7 @@ export default function Pagination({ page, totalPages, total, pageSize, onPageCh
               onClick={() => onPageChange(p as number)}
               className={`w-8 h-7 text-xs rounded border transition-colors ${
                 p === page
-                  ? 'bg-[#232F3E] text-white border-[#232F3E]'
+                  ? 'bg-[#2CA5FF] text-white border-[#2CA5FF]'
                   : 'bg-white text-[#0066c0] border-[#d5d9d9] hover:bg-[#f7f8f8]'
               }`}
             >

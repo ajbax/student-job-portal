@@ -38,7 +38,7 @@ export default function JobApplyPage() {
 
   if (submitted) {
     return (
-      <div className="min-h-[calc(100vh-93px)] flex items-center justify-center px-4 bg-[#f2f3f3]">
+      <div className="min-h-[calc(100vh-93px)] flex items-center justify-center px-4 bg-[#F1F1F1]">
         <div className="bg-white border border-[#d5d9d9] rounded-lg p-8 max-w-md w-full text-center shadow-sm">
           <div className="w-14 h-14 rounded-full bg-green-100 border-2 border-green-400 flex items-center justify-center mx-auto mb-4">
             <svg className="w-7 h-7 text-green-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
@@ -65,7 +65,7 @@ export default function JobApplyPage() {
 
   return (
     <div>
-      <div className="bg-[#232F3E] px-4 py-5">
+      <div className="bg-[#2CA5FF] px-4 py-5">
         <div className="max-w-7xl mx-auto">
           <h1 className="text-lg font-bold text-white">Apply for position</h1>
           <p className="text-gray-400 text-xs mt-0.5">Complete your application below</p>
@@ -86,8 +86,8 @@ export default function JobApplyPage() {
 
       <div className="max-w-3xl mx-auto px-4 py-6">
         <div className="bg-white border border-[#d5d9d9] rounded overflow-hidden">
-          <div className="bg-[#fffbf0] border-b border-[#e6a817] px-5 py-4 flex items-start gap-3">
-            <svg className="w-5 h-5 text-[#FF9900] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+          <div className="bg-[#eff8ff] border-b border-[#93c5fd] px-5 py-4 flex items-start gap-3">
+            <svg className="w-5 h-5 text-[#2CA5FF] shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clipRule="evenodd" />
             </svg>
             <div>

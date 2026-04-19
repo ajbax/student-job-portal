@@ -39,7 +39,7 @@ export default function ApplicationTimeline({ application }: ApplicationTimeline
                     ? 'border-[#d5d9d9] bg-white text-[#888c8c]'
                     : isDone
                     ? isCurrent
-                      ? 'border-[#FF9900] bg-[#FF9900] text-white'
+                      ? 'border-[#2CA5FF] bg-[#2CA5FF] text-white'
                       : 'border-green-500 bg-green-500 text-white'
                     : 'border-[#d5d9d9] bg-white text-[#888c8c]'
                 }`}>
@@ -52,7 +52,7 @@ export default function ApplicationTimeline({ application }: ApplicationTimeline
                   )}
                 </div>
                 <p className={`text-[10px] mt-1 text-center leading-tight font-medium ${
-                  isCurrent ? 'text-[#FF9900]' : isDone ? 'text-green-600' : 'text-[#888c8c]'
+                  isCurrent ? 'text-[#2CA5FF]' : isDone ? 'text-green-600' : 'text-[#888c8c]'
                 }`}>
                   {step.label}
                 </p>

@@ -23,7 +23,7 @@ export default function JobFiltersBar({ onFilter }: JobFiltersBarProps) {
   return (
     <form onSubmit={handleSubmit(onFilter)}>
       <div className="flex gap-2 mb-3">
-        <div className="flex flex-1 border border-[#888c8c] rounded overflow-hidden focus-within:border-[#e77600] focus-within:ring-2 focus-within:ring-[#e77600]/30">
+        <div className="flex flex-1 border border-[#888c8c] rounded overflow-hidden focus-within:border-[#2CA5FF] focus-within:ring-2 focus-within:ring-[#2CA5FF]/30">
           <div className="flex items-center pl-3 text-gray-400">
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z" />
@@ -35,7 +35,7 @@ export default function JobFiltersBar({ onFilter }: JobFiltersBarProps) {
             {...register('search')}
           />
         </div>
-        <div className="flex w-44 border border-[#888c8c] rounded overflow-hidden focus-within:border-[#e77600] focus-within:ring-2 focus-within:ring-[#e77600]/30">
+        <div className="flex w-44 border border-[#888c8c] rounded overflow-hidden focus-within:border-[#2CA5FF] focus-within:ring-2 focus-within:ring-[#2CA5FF]/30">
           <div className="flex items-center pl-3 text-gray-400">
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0zM19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
@@ -57,7 +57,7 @@ export default function JobFiltersBar({ onFilter }: JobFiltersBarProps) {
             key={t}
             className={`flex items-center gap-1 px-2.5 py-1 rounded text-xs font-medium cursor-pointer border transition-colors select-none ${
               selectedType === t
-                ? 'bg-[#232F3E] text-white border-[#232F3E]'
+                ? 'bg-[#2CA5FF] text-white border-[#2CA5FF]'
                 : 'bg-white text-[#565959] border-[#d5d9d9] hover:border-[#888c8c]'
             }`}
           >
@@ -68,7 +68,7 @@ export default function JobFiltersBar({ onFilter }: JobFiltersBarProps) {
         <button
           type="button"
           onClick={() => { reset(); onFilter({}) }}
-          className="text-xs text-[#0066c0] hover:text-[#c45500] hover:underline ml-1"
+          className="text-xs text-[#0066c0] hover:text-[#1a8fd4] hover:underline ml-1"
         >
           Clear all
         </button>
